@@ -1,3 +1,3 @@
 Welcome to the qbasic-reversi-port-to-pas2js wiki!
 
-![](https://github.com/RetroNick2020/qbasic-reversi-port-to-pas2js/wiki/images/RM.PNG)
+![](https://github.com/RetroNick2020/qbasic-reversi-port-to-pas2js/wiki/images/reversi.png)
